@@ -79,6 +79,12 @@ DEX_PATCHES = {
         (0x1A4174, bytes.fromhex("71 10 bf 62 03 00"), bytes.fromhex("0e 00 00 00 00 00")),
         # 17. CommandReceiver.onReceive(Context,Intent)V @ 0x190d2c (tries=0) -> return-void
         (0x190D2C, bytes.fromhex("71 00 ce 36 00 00"), bytes.fromhex("0e 00 00 00 00 00")),
+        # 18. DeviceCredentialTZ.provision()V @ classes.dex code_item 0x18ae5c,
+        #     insns 0x18ae6c (tries=0, insns_size=27): return-void. Stops the
+        #     Find device background executor NPE where ServerProtocol.key()
+        #     passes a null key into URLEncoder.encode() during TZ/EID credential
+        #     reprovisioning triggered by Settings/MiAccount binder calls.
+        (0x18AE6C, bytes.fromhex("71 00 9b 35 00 00"), bytes.fromhex("12 00 0f 00 00 00")),
     ],
 }
 

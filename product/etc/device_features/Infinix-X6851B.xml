@@ -237,6 +237,8 @@
     <bool name="support_gesture_wakeup">true</bool>
     <!-- whether support always on -->
     <bool name="support_aod">true</bool>
+    <!-- whether support fullscreen / seamless AOD -->
+    <bool name="support_aod_fullscreen">true</bool>
     <bool name="is_aod_normal_brightness">true</bool>
     <bool name="is_video_screen">true</bool>
     <!-- whether support keycode_goto_dismiss -->
@@ -246,6 +248,8 @@
     <!--Led light features-->
     <bool name="support_led_light">false</bool>
     <bool name="support_led_color">false</bool>
+    <bool name="support_led_colorful">true</bool>
+    <bool name="support_led_schedule">true</bool>
     <bool name="support_audio_loopback">true</bool>
     <!--whether notification led default value on-->
     <bool name="default_notification_led_on">false</bool>

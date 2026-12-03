@@ -1,2 +1,4 @@
 on post-fs-data
     symlink /dev/st21nfc /dev/nq-nci
+    mkdir /data/nfc 0770 nfc nfc
+    restorecon_recursive /data/nfc

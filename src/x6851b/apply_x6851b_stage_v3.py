@@ -181,7 +181,8 @@ if [ -n "$MIEXT_PROD" ]; then
     MIUICompassGlobal \
     MIUISoundRecorderTargetSdk30Global \
     MiuiScanner \
-    MIDrop
+    MIDrop \
+    XMRemoteController
   do
     if [ -d "$MIEXT_PROD/data-app/$app" ]; then
       mkdir -p "$K/product/app/$app"

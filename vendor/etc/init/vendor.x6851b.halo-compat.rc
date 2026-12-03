@@ -1,0 +1,13 @@
+# Infinix X6851B Active Halo (AW22127) permissions
+on boot
+    chown system system /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/tran_led_cmd
+    chmod 0666 /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/tran_led_cmd
+    restorecon /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/tran_led_cmd
+    chown system system /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg
+    chmod 0666 /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg
+    restorecon /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg
+
+on property:sys.boot_completed=1
+    chown system system /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg
+    chmod 0666 /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg
+    restorecon /sys/devices/platform/11ed0000.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg

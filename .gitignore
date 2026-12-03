@@ -5,6 +5,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 work/
+backups/
 
 # Unpatched stock/updated Xiaomi APKs and their extracted libs (excluded so repo tracks only patched APKs)
 product/app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk

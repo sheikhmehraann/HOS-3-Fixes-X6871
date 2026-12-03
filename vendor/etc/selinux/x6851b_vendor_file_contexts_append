@@ -1,0 +1,6 @@
+# X6851B HyperOS 3 Enforcing file contexts (FOD manifest/init + ST21NFC storage + Active Halo AW22127)
+/vendor/etc/init/vendor\.xiaomi\.hardware\.fingerprintextension-service\.rc   u:object_r:vendor_configs_file:s0
+/vendor/etc/vintf/manifest/vendor\.xiaomi\.hardware\.fingerprintextension\.xml u:object_r:vendor_configs_file:s0
+/data/nfc(/.*)?                                           u:object_r:nfc_data_file:s0
+/sys/devices/platform/11ed0000\.i2c/i2c-0/0-006a/tran_led_cmd u:object_r:sysfs_tran_led_file:s0
+/sys/devices/platform/11ed0000\.i2c/i2c-0/0-006a/leds/aw22xxx_led/reg u:object_r:sysfs_tran_led_file:s0

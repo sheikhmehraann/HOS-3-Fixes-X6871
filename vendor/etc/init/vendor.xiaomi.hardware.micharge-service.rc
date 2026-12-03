@@ -5,4 +5,5 @@ service vendor.xiaomi.hardware.micharge-service /vendor/bin/hw/vendor.xiaomi.har
     capabilities WAKE_ALARM
 
 on property:sys.boot_completed=1
+    setprop persist.vendor.battery.erp true
     write /sys/devices/platform/charger/chgspeed_ctl "1:3"
