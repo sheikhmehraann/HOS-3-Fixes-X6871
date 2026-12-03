@@ -1,5 +1,8 @@
 # HOS-3-Fixes-X6871
 
+> [!WARNING]
+> **Status: UNFINISHED / Work in Progress** — This repository contains in-progress HyperOS 3 fixes and patches for Infinix GT 20 Pro (`Infinix-X6871`) and is not yet finished. Expect rough edges, unfinalized changes, and ongoing work.
+
 Device-specific fixes, native HAL bridges, binary/DEX patches, SELinux Enforcing policy rules, ART profiles, and DNA staging tools for porting HyperOS 3 onto Infinix GT 20 Pro (`Infinix-X6871`).
 
 ## Target Hardware and Base ROM
